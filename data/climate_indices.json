@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T06:05:19Z",
+  "generated_utc": "2026-11-29T20:01:46Z",
   "enso": {
     "latest_week_ending": "2026-11-18",
     "nino34_weekly_anomaly_c": 2.4,
@@ -10,11 +10,11 @@
     "source": "https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt"
   },
   "mjo": {
-    "date": "2026-11-24",
-    "rmm1": 1.196,
-    "rmm2": -0.293,
+    "date": "2026-11-25",
+    "rmm1": 1.054,
+    "rmm2": -0.247,
     "phase": 4,
-    "amplitude": 1.231,
+    "amplitude": 1.083,
     "active": true,
     "impact_category": "active",
     "impact_text": "Active wave over the Maritime Continent \u2014 favours monsoon rain bursts and storm outbreaks over Sabah.",
