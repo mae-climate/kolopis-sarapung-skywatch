@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-11-29T20:01:46Z",
+  "generated_utc": "2026-11-30T06:46:03Z",
   "enso": {
-    "latest_week_ending": "2026-11-18",
+    "latest_week_ending": "2026-11-25",
     "nino34_weekly_anomaly_c": 2.4,
-    "nino34_3mo_running_avg_c": 2.22,
+    "nino34_3mo_running_avg_c": 2.27,
     "phase": "El Nino",
     "strength": "Very Strong",
     "note": "3-month running average used for phase/strength classification (closer to official RONI methodology than the single latest week).",
