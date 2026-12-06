@@ -1,49 +1,49 @@
 {
-  "generated_utc": "2026-12-06T15:09:21Z",
+  "generated_utc": "2026-12-06T23:52:19Z",
   "station": {
     "name": "Kota Kinabalu, Sabah, Malaysia",
-    "aqi": 23,
+    "aqi": 25,
     "dominant_pollutant": "",
     "iaqi": {
       "aqi": {
-        "v": 23
+        "v": 25
       },
       "co": {
         "v": 0.1
       },
       "dew": {
-        "v": 24
+        "v": 23.5
       },
       "h": {
-        "v": 83
+        "v": 91
       },
       "no2": {
-        "v": 1.1
+        "v": 0.7
       },
       "o3": {
-        "v": 1.6
+        "v": 0.6
       },
       "p": {
-        "v": 1010.5
+        "v": 1010
       },
       "pm10": {
-        "v": 13
+        "v": 16
       },
       "pm25": {
-        "v": 30
+        "v": 10
       },
       "so2": {
         "v": 0.2
       },
       "t": {
-        "v": 27
+        "v": 25
       },
       "w": {
-        "v": 2.8
+        "v": 2.3
       }
     },
-    "observed_local": "2026-12-06 22:00:00",
-    "observed_iso": "2026-12-06T22:00:00+08:00",
+    "observed_local": "2026-12-07 06:00:00",
+    "observed_iso": "2026-12-07T06:00:00+08:00",
     "station_url": "https://aqicn.org/city/malaysia/sabah/kota-kinabalu",
     "attributions": [
       {
