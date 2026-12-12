@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T05:20:21Z",
+  "generated_utc": "2026-12-12T21:43:13Z",
   "enso": {
     "latest_week_ending": "2026-12-02",
     "nino34_weekly_anomaly_c": 2.4,
@@ -10,14 +10,14 @@
     "source": "https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt"
   },
   "mjo": {
-    "date": "2026-12-07",
-    "rmm1": 0.13,
-    "rmm2": -1.071,
-    "phase": 3,
-    "amplitude": 1.079,
+    "date": "2026-12-08",
+    "rmm1": -0.08,
+    "rmm2": -1.128,
+    "phase": 2,
+    "amplitude": 1.13,
     "active": true,
-    "impact_category": "transitional",
-    "impact_text": "Transitional phase \u2014 MJO influence over the Maritime Continent is weak or shifting.",
+    "impact_category": "suppressed",
+    "impact_text": "Suppressed wave (Indian Ocean / W. Hemisphere phase) \u2014 sinking dry air, sunny/hot spells favoured over Sabah.",
     "source": "https://psl.noaa.gov/mjo/mjoindex/romi.cpcolr.1x.txt"
   }
 }
