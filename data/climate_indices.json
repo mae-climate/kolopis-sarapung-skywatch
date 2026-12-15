@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-14T07:25:39Z",
+  "generated_utc": "2026-12-15T09:38:52Z",
   "enso": {
-    "latest_week_ending": "2026-12-02",
-    "nino34_weekly_anomaly_c": 2.4,
-    "nino34_3mo_running_avg_c": 2.31,
+    "latest_week_ending": "2026-12-09",
+    "nino34_weekly_anomaly_c": 2.5,
+    "nino34_3mo_running_avg_c": 2.35,
     "phase": "El Nino",
     "strength": "Very Strong",
     "note": "3-month running average used for phase/strength classification (closer to official RONI methodology than the single latest week).",
     "source": "https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt"
   },
   "mjo": {
-    "date": "2026-12-09",
-    "rmm1": -0.189,
-    "rmm2": -1.215,
+    "date": "2026-12-10",
+    "rmm1": -0.278,
+    "rmm2": -1.239,
     "phase": 2,
-    "amplitude": 1.229,
+    "amplitude": 1.27,
     "active": true,
     "impact_category": "suppressed",
     "impact_text": "Suppressed wave (Indian Ocean / W. Hemisphere phase) \u2014 sinking dry air, sunny/hot spells favoured over Sabah.",
