@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T11:44:46Z",
+  "generated_utc": "2026-12-20T16:57:28Z",
   "enso": {
     "latest_week_ending": "2026-12-09",
     "nino34_weekly_anomaly_c": 2.5,
@@ -10,11 +10,11 @@
     "source": "https://www.cpc.ncep.noaa.gov/data/indices/rel_wksst9120.txt"
   },
   "mjo": {
-    "date": "2026-12-15",
-    "rmm1": -0.211,
-    "rmm2": -0.621,
-    "phase": 2,
-    "amplitude": 0.656,
+    "date": "2026-12-16",
+    "rmm1": -0.305,
+    "rmm2": -0.223,
+    "phase": 1,
+    "amplitude": 0.378,
     "active": false,
     "impact_category": "transitional",
     "impact_text": "Weak/incoherent MJO signal (amplitude < 1.0) \u2014 little influence expected.",
